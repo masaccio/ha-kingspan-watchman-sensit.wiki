@@ -3,10 +3,10 @@ HACS ZIP releases cannot use branches, so manual installation is required; the m
 
 ## Installation
 
-Change `BRANCH="dev"` to your desired branch (`main`, `staging`, etc.), then run:
+Change `BRANCH="v4.0"` to your desired branch (`main`, `staging`, etc.), then run:
 
 ```bash
-BRANCH="dev"
+BRANCH="v4.0"
 curl -L -f -o /tmp/ha-kingspan-watchman-sensit "https://github.com/masaccio/ha-kingspan-watchman-sensit/archive/refs/heads/$BRANCH.zip"
 mkdir -p /tmp/ha-kingspan-watchman-sensit-extract
 unzip -q /tmp/ha-kingspan-watchman-sensit -d /tmp/ha-kingspan-watchman-sensit-extract
