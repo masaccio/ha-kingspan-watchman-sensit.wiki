@@ -22,4 +22,4 @@ rm -rf /tmp/ha-kingspan-watchman-sensit /tmp/ha-kingspan-watchman-sensit-extract
 cat config/custom_components/kingspan_watchman_sensit/manifest.json
 ```
 
-Now restart Home Assistant.
+Now restart Home Assistant, either from the front-end or using `ha core restart`.
